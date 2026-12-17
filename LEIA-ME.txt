@@ -1,0 +1,11 @@
+SABORES DO MUNDO
+================
+Para abrir o site: dê DUPLO CLIQUE no arquivo  index.html
+(não precisa instalar nada nem rodar servidor).
+
+Observações:
+- Se estiver dentro de um .zip, extraia a pasta primeiro.
+- Cadastro e login são simulados no próprio navegador (localStorage):
+  as contas ficam salvas só neste computador/navegador.
+- A tela usa fontes do Google; sem internet o site funciona normalmente,
+  só com a fonte padrão do sistema.

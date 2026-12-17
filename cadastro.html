@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro · Sabores do Mundo</title>
+    <link rel="stylesheet" href="css/global.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <nav id="nav-principal">
+            <a href="index.html" class="botao-padrao">Home</a>
+            <!-- os botões de Login / Cadastro / Logout são colocados aqui pelo js/app.js -->
+        </nav>
+    </header>
+
+    <main>
+
+        <form id="form-cadastro" novalidate>
+            <p id="mensagem" class="mensagem" role="alert"></p>
+            <input type="text" placeholder="Username..." name="username" autocomplete="username">
+            <input type="text" placeholder="Primeiro nome..." name="firstname" autocomplete="given-name">
+            <input type="text" placeholder="Sobrenome..." name="lastname" autocomplete="family-name">
+            <input type="text" placeholder="Email..." name="email" autocomplete="email">
+            <input type="password" placeholder="Senha (mín. 6 caracteres)..." name="senha" autocomplete="new-password">
+            <input type="submit" value="Cadastrar">
+        </form>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - Receitas do Mundo</p>
+    </footer>
+
+</body>
+</html>
